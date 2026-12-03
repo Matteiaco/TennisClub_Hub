@@ -1,0 +1,39 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 512 512" width="512" height="512">
+  <defs>
+    <linearGradient id="bg" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#1e293b" />
+      <stop offset="100%" stop-color="#0f172a" />
+    </linearGradient>
+    <linearGradient id="accent" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#38bdf8" />
+      <stop offset="100%" stop-color="#2563eb" />
+    </linearGradient>
+  </defs>
+
+  <!-- Background Card -->
+  <rect width="512" height="512" rx="112" fill="url(#bg)" />
+  <rect x="16" y="16" width="480" height="480" rx="96" fill="none" stroke="#334155" stroke-width="8" />
+
+  <!-- Racket Frame -->
+  <path d="M 256 90 C 180 90, 140 150, 140 230 C 140 300, 190 350, 240 358 L 240 430 L 272 430 L 272 358 C 322 350, 372 300, 372 230 C 372 150, 332 90, 256 90 Z" fill="none" stroke="url(#accent)" stroke-width="18" stroke-linejoin="round" />
+  
+  <!-- Racket Handle Base -->
+  <rect x="231" y="420" width="50" height="55" rx="8" fill="#38bdf8" />
+
+  <!-- Stringing Mesh (Incordatura) -->
+  <line x1="200" y1="140" x2="312" y2="140" stroke="#475569" stroke-width="4" />
+  <line x1="175" y1="180" x2="337" y2="180" stroke="#475569" stroke-width="4" />
+  <line x1="162" y1="220" x2="350" y2="220" stroke="#475569" stroke-width="4" />
+  <line x1="168" y1="260" x2="344" y2="260" stroke="#475569" stroke-width="4" />
+  <line x1="188" y1="300" x2="324" y2="300" stroke="#475569" stroke-width="4" />
+  
+  <line x1="200" y1="135" x2="200" y2="320" stroke="#475569" stroke-width="4" />
+  <line x1="237" y1="100" x2="237" y2="355" stroke="#475569" stroke-width="4" />
+  <line x1="275" y1="100" x2="275" y2="355" stroke="#475569" stroke-width="4" />
+  <line x1="312" y1="135" x2="312" y2="320" stroke="#475569" stroke-width="4" />
+
+  <!-- Tennis Ball (Yellow Accent) -->
+  <circle cx="340" cy="150" r="46" fill="#ccff00" />
+  <path d="M 306 122 C 320 140, 320 160, 306 178" fill="none" stroke="#1e293b" stroke-width="5" stroke-linecap="round" />
+  <path d="M 374 122 C 360 140, 360 160, 374 178" fill="none" stroke="#1e293b" stroke-width="5" stroke-linecap="round" />
+</svg>

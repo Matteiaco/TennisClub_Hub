@@ -1,0 +1,40 @@
+# Dipendenze e build
+node_modules
+dist
+dist-ssr
+dev-dist
+
+# Cache e stato locale Firebase
+.firebase/
+firebase-debug.log*
+firestore-debug.log*
+ui-debug.log*
+
+# Variabili d'ambiente e credenziali sensibili
+.env
+.env.*
+cred.env
+*.local
+serviceAccountKey.json
+*serviceAccount*.json
+!*.example
+
+# Log
+logs
+*.log
+npm-debug.log*
+yarn-debug.log*
+yarn-error.log*
+pnpm-debug.log*
+lerna-debug.log*
+
+# Editor e sistema operativo
+.vscode/*
+!.vscode/extensions.json
+.idea
+.DS_Store
+*.suo
+*.ntvs*
+*.njsproj
+*.sln
+*.sw?

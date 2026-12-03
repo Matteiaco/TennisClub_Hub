@@ -1,0 +1,54 @@
+rules_version = '2';
+service cloud.firestore {
+  match /databases/{database}/documents {
+    function isSignedIn() {
+      return request.auth != null;
+    }
+
+    function isManager() {
+      return isSignedIn() &&
+        get(/databases/$(database)/documents/users/$(request.auth.uid)).data.role == 'gestore';
+    }
+
+    match /users/{userId} {
+      allow read: if isSignedIn();
+      allow create: if isSignedIn() && request.auth.uid == userId;
+      allow update: if isSignedIn() && (request.auth.uid == userId || isManager());
+    }
+
+    match /courts/{courtId} {
+      allow read: if isSignedIn();
+      allow create, update, delete: if isManager();
+    }
+
+    match /reservations/{resId} {
+      allow read, create, update: if isSignedIn();
+    }
+
+    match /rackets/{racketId} {
+      allow read, update, delete: if isSignedIn() && resource.data.userId == request.auth.uid;
+      allow create: if isSignedIn() && request.resource.data.userId == request.auth.uid;
+    }
+
+    match /stringCatalog/{stringId} {
+      allow read, update: if isSignedIn();
+      allow create, delete: if isManager();
+    }
+
+    match /stringingRequests/{reqId} {
+      allow read: if isSignedIn();
+      allow create: if isSignedIn() && request.resource.data.userId == request.auth.uid;
+      allow update: if isSignedIn() && (resource.data.userId == request.auth.uid || isManager());
+    }
+
+    match /announcements/{annId} {
+      allow read, create: if isSignedIn();
+      allow delete: if isSignedIn() && (resource.data.authorId == request.auth.uid || isManager());
+
+      match /comments/{commentId} {
+        allow read, create: if isSignedIn();
+        allow delete: if isSignedIn() && (resource.data.authorId == request.auth.uid || isManager());
+      }
+    }
+  }
+}

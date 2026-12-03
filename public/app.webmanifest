@@ -1,0 +1,52 @@
+{
+  "name": "TennisClub Hub",
+  "short_name": "TennisClub",
+  "description": "PWA per la gestione delle prenotazioni campi, bacheca annunci e incordature del circolo tennis.",
+  "start_url": "/",
+  "display": "standalone",
+  "background_color": "#0f172a",
+  "theme_color": "#0f172a",
+  "orientation": "portrait-primary",
+  "icons": [
+        {
+            "src": "/icons/icon-192x192.png",
+            "sizes": "192x192",
+            "type": "image/png",
+            "purpose": "any"
+        },
+        {
+            "src": "/icons/icon-192x192.png",
+            "sizes": "192x192",
+            "type": "image/png",
+            "purpose": "maskable"
+        },
+        {
+            "src": "/icons/icon-512x512.png",
+            "sizes": "512x512",
+            "type": "image/png",
+            "purpose": "any"
+        },
+        {
+            "src": "/icons/icon-512x512.png",
+            "sizes": "512x512",
+            "type": "image/png",
+            "purpose": "maskable"
+        }
+  ],
+  "screenshots": [
+        {
+            "src": "/icons/screenshot_desktop.png",
+            "sizes": "1919x1079",
+            "type": "image/png",
+            "form_factor": "wide",
+            "label": "Dashboard principale desktop di TennisClub Hub"
+        },
+        {
+            "src": "/icons/screenshot_mobile.jpg",
+            "sizes": "625x1280",
+            "type": "image/jpeg",
+            "form_factor": "narrow",
+            "label": "Vista mobile di TennisClub Hub"
+        }
+  ]
+}

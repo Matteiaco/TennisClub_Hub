@@ -1,0 +1,70 @@
+<!DOCTYPE html>
+<html lang="it">
+    <head>
+        <meta charset="UTF-8" />
+        <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+        <title>
+            Offline - TennisClub Hub
+        </title>
+        <style>
+            body {
+            background-color: #0f172a;
+            color: #f8fafc;
+            font-family: system-ui, -apple-system, sans-serif;
+            display: flex;
+            flex-direction: column;
+            align-items: center;
+            justify-content: center;
+            height: 100vh;
+            margin: 0;
+            text-align: center;
+            padding: 1rem;
+            }
+            .card {
+            background: #1e293b;
+            border: 1px solid #334155;
+            padding: 2.5rem;
+            border-radius: 12px;
+            max-width: 400px;
+            box-shadow: 0 10px 15px -3px rgba(0, 0, 0, 0.3);
+            }
+            h1 {
+            color: #38bdf8;
+            font-size: 1.5rem;
+            margin-top: 0;
+            }
+            p {
+            color: #94a3b8;
+            font-size: 0.95rem;
+            line-height: 1.5;
+            }
+            button {
+            background: #2563eb;
+            color: white;
+            border: none;
+            padding: 0.7rem 1.5rem;
+            border-radius: 6px;
+            font-weight: bold;
+            cursor: pointer;
+            margin-top: 1rem;
+            font-size: 0.9rem;
+            }
+            button:hover {
+            background: #1d4ed8;
+            }
+        </style>
+    </head>
+    <body>
+        <div class="card">
+            <h1>
+                📡 Sei offline
+            </h1>
+            <p>
+                Al momento non disponi di una connessione a Internet. Le prenotazioni salvate in locale e il database offline rimangono consultabili, ma questa pagina richiede una connessione attiva.
+            </p>
+            <button type="button" onclick="window.location.reload()">
+                Riprova a connetterti
+            </button>
+        </div>
+    </body>
+</html>

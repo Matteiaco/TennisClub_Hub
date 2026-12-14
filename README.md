@@ -24,7 +24,7 @@ TennisClub_Hub/
 │   ├── index.js               # Listener Firestore su eventi chiave + invio notifiche Web Push (VAPID)
 │   ├── package.json           # Dipendenze del push server
 │   └── package-lock.json
-├── .firebaserc                # Alias del progetto Firebase (se presente nel repository)
+├── .firebaserc                # Alias del progetto Firebase
 ├── firebase.json              # Configurazione Firebase Hosting (public: "dist", rewrite SPA)
 ├── firestore.rules            # Riferimento regole Cloud Firestore (gestite direttamente da console Firebase)
 ├── index.html                 # Documento HTML principale, meta PWA/iOS e link al manifest
@@ -53,7 +53,7 @@ TennisClub_Hub/
 
 ## Configurazione delle Credenziali
 
-Per motivi di sicurezza, i file sensibili non sono versionati su GitHub (sono esclusi tramite `.gitignore`).
+Per motivi di sicurezza, i file sensibili non sono versionati su GitHub.
 
 1. Prendere i file **`cred.env`** e **`serviceAccountKey.json`** allegati alla mail di consegna.
 2. Inserire **entrambi** i file all'interno della cartella **`tennisclub-push-server/`**:

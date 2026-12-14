@@ -13,7 +13,7 @@ TennisClub_Hub/
 ├── public/                    # Asset statici, icone e manifest PWA
 ├── src/                       # Front-end PWA (Svelte 5 + Vite + Firebase)
 │   ├── lib/
-│   │   ├── components/        # Componenti UI (prenotazioni, locker, incordature, bacheca, profilo...)
+│   │   └── components/        # Componenti UI (prenotazioni, locker, incordature, bacheca, profilo...)
 │   ├── app.css                # Stili globali dell'applicazione
 │   ├── firebase.js            # Inizializzazione Auth e Cloud Firestore (con persistenza multi-tab)
 │   ├── App.svelte             # Shell applicativa, navigazione, safe-area mobile e push setup
